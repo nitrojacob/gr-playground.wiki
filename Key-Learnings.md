@@ -1,0 +1,7 @@
+# Key Learnings
+
+1. As the testcase complexity increases, the agent autonomous runtime increases. At some point, the current architecture's limit reaches, and you see the agent tweaking parameters and running the testcase over and over for a long time. The agent never bails out and jumps out of the box for thinking.
+
+At this point, intervene, and evaluate alternate architectures. This happened twice already in this project -- 
+a. the automatic modulation classification algorithm where switch was made from heuristic decision tree -> ml
+b. the channel identification where switch was made from ppd_heuristic -> cfar_heuristic
