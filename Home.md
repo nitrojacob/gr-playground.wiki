@@ -1,2 +1,5 @@
 Welcome to the gr-playground wiki!
-[Key Learnings](Key Learnings)
+
+# Contents
+
+[Key Learnings](Key-Learnings)
